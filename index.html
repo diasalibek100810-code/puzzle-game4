@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Game 2.0</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="menu" id="menu">
+
+    <select id="theme">
+    <option value="dark">🌑 Тёмная</option>
+    <option value="neon">⚡ Неон</option>
+    <option value="anime">🌸 Аниме</option>
+</select>
+
+    <h1>🧩 Puzzle Game PRO</h1>
+
+    <input type="file" id="imageInput" accept="image/*">
+
+    <select id="mode">
+        <option value="3">Легко (3×3)</option>
+        <option value="4">Средне (4×4)</option>
+        <option value="5">Сложно (5×5)</option>
+        <option value="7">Экстрим (7×7 ≈ 50+)</option>
+        <option value="10">Хард (10×10 ≈ 100)</option>
+        <option value="12">Безумие (12×12 ≈ 150)</option>
+    </select>
+
+    <button id="startBtn">▶ Начать игру</button>
+
+</div>
+
+<div class="container hidden" id="game">
+
+    <h1>🧩 Puzzle Game PRO</h1>
+
+    <div class="top-panel">
+
+        <button id="backBtn">🏠 Меню</button>
+        <button id="shuffleBtn">🔀 Перемешать</button>
+
+    </div>
+
+    <div class="stats">
+        <div id="moves">Ходы: 0</div>
+        <div id="timer">Время: 0 сек</div>
+    </div>
+
+    <div id="board"></div>
+
+    <div id="message"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+<div id="record">Рекорд: -</div>
+
+<div id="stars"></div>
+
+<div id="leaderboard"></div>
+
+</body>
